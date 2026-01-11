@@ -1,0 +1,85 @@
+split,label,bin_name,src_path,dst_path,md_count
+trainval,healthy,busra4,gorseller\healthy\busra4,gorseller_trainval_seed42\healthy\busra4,3
+trainval,healthy,elif 3,gorseller\healthy\elif 3,gorseller_trainval_seed42\healthy\elif 3,3
+trainval,healthy,busra8,gorseller\healthy\busra8,gorseller_trainval_seed42\healthy\busra8,3
+trainval,scoliosis,yabanci_2_sagliksiz,gorseller\scoliosis\yabanci_2_sagliksiz,gorseller_trainval_seed42\scoliosis\yabanci_2_sagliksiz,3
+trainval,healthy,yabanci1,gorseller\healthy\yabanci1,gorseller_trainval_seed42\healthy\yabanci1,3
+trainval,healthy,busra3,gorseller\healthy\busra3,gorseller_trainval_seed42\healthy\busra3,3
+trainval,healthy,busra7,gorseller\healthy\busra7,gorseller_trainval_seed42\healthy\busra7,3
+trainval,healthy,elif 8,gorseller\healthy\elif 8,gorseller_trainval_seed42\healthy\elif 8,3
+trainval,scoliosis,ebrar8,gorseller\scoliosis\ebrar8,gorseller_trainval_seed42\scoliosis\ebrar8,3
+trainval,healthy,elif 12,gorseller\healthy\elif 12,gorseller_trainval_seed42\healthy\elif 12,3
+trainval,healthy,elif 19,gorseller\healthy\elif 19,gorseller_trainval_seed42\healthy\elif 19,3
+trainval,healthy,elif 9,gorseller\healthy\elif 9,gorseller_trainval_seed42\healthy\elif 9,3
+trainval,scoliosis,ebrar11,gorseller\scoliosis\ebrar11,gorseller_trainval_seed42\scoliosis\ebrar11,3
+trainval,scoliosis,mujgan_6_sagliksiz,gorseller\scoliosis\mujgan_6_sagliksiz,gorseller_trainval_seed42\scoliosis\mujgan_6_sagliksiz,3
+trainval,healthy,Elif_2,gorseller\healthy\Elif_2,gorseller_trainval_seed42\healthy\Elif_2,3
+trainval,healthy,elif 5,gorseller\healthy\elif 5,gorseller_trainval_seed42\healthy\elif 5,3
+trainval,healthy,busra 19,gorseller\healthy\busra 19,gorseller_trainval_seed42\healthy\busra 19,3
+trainval,healthy,busra12,gorseller\healthy\busra12,gorseller_trainval_seed42\healthy\busra12,3
+trainval,scoliosis,ebrar9,gorseller\scoliosis\ebrar9,gorseller_trainval_seed42\scoliosis\ebrar9,3
+trainval,scoliosis,ahmet_5_sagliksiz,gorseller\scoliosis\ahmet_5_sagliksiz,gorseller_trainval_seed42\scoliosis\ahmet_5_sagliksiz,3
+trainval,healthy,busra13,gorseller\healthy\busra13,gorseller_trainval_seed42\healthy\busra13,3
+trainval,scoliosis,ebrar6,gorseller\scoliosis\ebrar6,gorseller_trainval_seed42\scoliosis\ebrar6,3
+trainval,healthy,busra15,gorseller\healthy\busra15,gorseller_trainval_seed42\healthy\busra15,3
+trainval,scoliosis,mujgan_9_sagliksiz,gorseller\scoliosis\mujgan_9_sagliksiz,gorseller_trainval_seed42\scoliosis\mujgan_9_sagliksiz,3
+trainval,healthy,elif 11,gorseller\healthy\elif 11,gorseller_trainval_seed42\healthy\elif 11,3
+trainval,healthy,elif 18,gorseller\healthy\elif 18,gorseller_trainval_seed42\healthy\elif 18,3
+trainval,healthy,mujgan8,gorseller\healthy\mujgan8,gorseller_trainval_seed42\healthy\mujgan8,3
+trainval,healthy,busra 18,gorseller\healthy\busra 18,gorseller_trainval_seed42\healthy\busra 18,3
+trainval,scoliosis,ebrar19,gorseller\scoliosis\ebrar19,gorseller_trainval_seed42\scoliosis\ebrar19,3
+trainval,healthy,elif 7,gorseller\healthy\elif 7,gorseller_trainval_seed42\healthy\elif 7,3
+trainval,healthy,elif 16,gorseller\healthy\elif 16,gorseller_trainval_seed42\healthy\elif 16,3
+trainval,scoliosis,ahmet_3_sagliksiz,gorseller\scoliosis\ahmet_3_sagliksiz,gorseller_trainval_seed42\scoliosis\ahmet_3_sagliksiz,3
+trainval,healthy,elif 17,gorseller\healthy\elif 17,gorseller_trainval_seed42\healthy\elif 17,3
+trainval,healthy,yabanci4,gorseller\healthy\yabanci4,gorseller_trainval_seed42\healthy\yabanci4,3
+trainval,scoliosis,ebrar13,gorseller\scoliosis\ebrar13,gorseller_trainval_seed42\scoliosis\ebrar13,3
+trainval,healthy,busra10,gorseller\healthy\busra10,gorseller_trainval_seed42\healthy\busra10,3
+trainval,scoliosis,ebrar10,gorseller\scoliosis\ebrar10,gorseller_trainval_seed42\scoliosis\ebrar10,3
+trainval,healthy,mujgan10,gorseller\healthy\mujgan10,gorseller_trainval_seed42\healthy\mujgan10,3
+trainval,healthy,elif 14,gorseller\healthy\elif 14,gorseller_trainval_seed42\healthy\elif 14,3
+trainval,healthy,ahmet2,gorseller\healthy\ahmet2,gorseller_trainval_seed42\healthy\ahmet2,3
+trainval,healthy,elif 4,gorseller\healthy\elif 4,gorseller_trainval_seed42\healthy\elif 4,3
+trainval,healthy,busra 16,gorseller\healthy\busra 16,gorseller_trainval_seed42\healthy\busra 16,3
+trainval,scoliosis,ebrar7,gorseller\scoliosis\ebrar7,gorseller_trainval_seed42\scoliosis\ebrar7,3
+trainval,healthy,busra_1,gorseller\healthy\busra_1,gorseller_trainval_seed42\healthy\busra_1,3
+trainval,healthy,elif 6,gorseller\healthy\elif 6,gorseller_trainval_seed42\healthy\elif 6,3
+trainval,scoliosis,ebrar4,gorseller\scoliosis\ebrar4,gorseller_trainval_seed42\scoliosis\ebrar4,3
+trainval,scoliosis,busra2sagliksiz,gorseller\scoliosis\busra2sagliksiz,gorseller_trainval_seed42\scoliosis\busra2sagliksiz,3
+trainval,scoliosis,ebrar5,gorseller\scoliosis\ebrar5,gorseller_trainval_seed42\scoliosis\ebrar5,3
+trainval,healthy,busra14,gorseller\healthy\busra14,gorseller_trainval_seed42\healthy\busra14,3
+trainval,scoliosis,ahmet_4_sagliksiz,gorseller\scoliosis\ahmet_4_sagliksiz,gorseller_trainval_seed42\scoliosis\ahmet_4_sagliksiz,3
+trainval,scoliosis,ebrar 20,gorseller\scoliosis\ebrar 20,gorseller_trainval_seed42\scoliosis\ebrar 20,3
+trainval,healthy,Elif_1,gorseller\healthy\Elif_1,gorseller_trainval_seed42\healthy\Elif_1,3
+trainval,healthy,busra 17,gorseller\healthy\busra 17,gorseller_trainval_seed42\healthy\busra 17,3
+trainval,scoliosis,ebrar3,gorseller\scoliosis\ebrar3,gorseller_trainval_seed42\scoliosis\ebrar3,3
+trainval,healthy,12,gorseller\healthy\12,gorseller_trainval_seed42\healthy\12,3
+trainval,healthy,BSA yurume,gorseller\healthy\BSA yurume,gorseller_trainval_seed42\healthy\BSA yurume,3
+trainval,healthy,elif 10,gorseller\healthy\elif 10,gorseller_trainval_seed42\healthy\elif 10,3
+trainval,healthy,elif 13,gorseller\healthy\elif 13,gorseller_trainval_seed42\healthy\elif 13,3
+trainval,healthy,ahmet1,gorseller\healthy\ahmet1,gorseller_trainval_seed42\healthy\ahmet1,3
+trainval,healthy,ahmet,gorseller\healthy\ahmet,gorseller_trainval_seed42\healthy\ahmet,3
+trainval,scoliosis,ahmet2sagliksiz,gorseller\scoliosis\ahmet2sagliksiz,gorseller_trainval_seed42\scoliosis\ahmet2sagliksiz,3
+trainval,scoliosis,ebrar12,gorseller\scoliosis\ebrar12,gorseller_trainval_seed42\scoliosis\ebrar12,3
+trainval,healthy,mujgan3,gorseller\healthy\mujgan3,gorseller_trainval_seed42\healthy\mujgan3,3
+trainval,scoliosis,ebrar14,gorseller\scoliosis\ebrar14,gorseller_trainval_seed42\scoliosis\ebrar14,3
+trainval,scoliosis,mujgan_7_sagliksiz,gorseller\scoliosis\mujgan_7_sagliksiz,gorseller_trainval_seed42\scoliosis\mujgan_7_sagliksiz,3
+trainval,healthy,mujgan2,gorseller\healthy\mujgan2,gorseller_trainval_seed42\healthy\mujgan2,3
+trainval,healthy,mujgan1,gorseller\healthy\mujgan1,gorseller_trainval_seed42\healthy\mujgan1,3
+test,scoliosis,ebrar18,gorseller\scoliosis\ebrar18,gorseller_test_seed42\scoliosis\ebrar18,3
+test,scoliosis,ebrar17,gorseller\scoliosis\ebrar17,gorseller_test_seed42\scoliosis\ebrar17,3
+test,scoliosis,ebrar16,gorseller\scoliosis\ebrar16,gorseller_test_seed42\scoliosis\ebrar16,3
+test,healthy,busra5,gorseller\healthy\busra5,gorseller_test_seed42\healthy\busra5,3
+test,healthy,mujgan4,gorseller\healthy\mujgan4,gorseller_test_seed42\healthy\mujgan4,3
+test,scoliosis,12sagliksiz,gorseller\scoliosis\12sagliksiz,gorseller_test_seed42\scoliosis\12sagliksiz,3
+test,healthy,busra9,gorseller\healthy\busra9,gorseller_test_seed42\healthy\busra9,3
+test,healthy,elif 15,gorseller\healthy\elif 15,gorseller_test_seed42\healthy\elif 15,3
+test,scoliosis,ebrar_yürüme_2,gorseller\scoliosis\ebrar_yürüme_2,gorseller_test_seed42\scoliosis\ebrar_yürüme_2,3
+test,healthy,busra11,gorseller\healthy\busra11,gorseller_test_seed42\healthy\busra11,3
+test,healthy,elif 20,gorseller\healthy\elif 20,gorseller_test_seed42\healthy\elif 20,3
+test,healthy,busra 20,gorseller\healthy\busra 20,gorseller_test_seed42\healthy\busra 20,3
+test,healthy,busra2,gorseller\healthy\busra2,gorseller_test_seed42\healthy\busra2,3
+test,healthy,mujgan5,gorseller\healthy\mujgan5,gorseller_test_seed42\healthy\mujgan5,3
+test,scoliosis,ebrar15,gorseller\scoliosis\ebrar15,gorseller_test_seed42\scoliosis\ebrar15,3
+test,healthy,busra6,gorseller\healthy\busra6,gorseller_test_seed42\healthy\busra6,3
+test,healthy,yabanci3,gorseller\healthy\yabanci3,gorseller_test_seed42\healthy\yabanci3,3
